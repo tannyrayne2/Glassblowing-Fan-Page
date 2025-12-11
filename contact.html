@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glassblowing Fan Page | Contact</title>
+
+  <!-- normalizer -->
+  <link rel="stylesheet" href="normalize.css" />
+
+  <!-- google fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;600;700&family=Prata&display=swap" rel="stylesheet">
+
+  <!-- css -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="contact-page">
+
+  <!-- header & nav -->
+  <header>
+    <nav class="navbar">
+      <div class="nav-left">
+        <a href="#discover-craft" class="fluid-small">Jump to Content</a>
+      </div>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="hamburger">☰</label>
+
+      <div class="nav-right">
+        <ul>
+          <li><a href="index.html" class="fluid-small">Home</a></li>
+          <li><a href="about.html" class="fluid-small">About</a></li>
+          <li><a href="services.html" class="fluid-small">Fan Favorites</a></li>
+          <li><a href="gallery.html" class="fluid-small">Featured Pieces</a></li>
+          <li><a href="contact.html" class="current fluid-small">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <section class="intro-section" id="discover-craft">
+
+    <div class="page-container">
+
+<div class="form-header">
+  <h1 class="fluid-header">SUMBIT A PIECE TO HAVE IT FEAUTRED!</h1>
+
+  <picture>
+    <source media="(max-width: 600px)" srcset="images/glass-logo-600.webp" type="image/webp">
+    <source media="(max-width: 900px)" srcset="images/glass-logo-900.webp" type="image/webp">
+    <source media="(max-width: 1200px)" srcset="images/glass-logo-1200.webp" type="image/webp">
+    <img src="images/glass-logo.png" alt="Glass Icon">
+  </picture>
+</div>
+
+      <p class="intro fluid-paragraph">
+        Welcome, fellow glass lover!
+        Use this form to join the community and share your favorite glass works--whether by artists you 
+        admire or pieces you've created yourself. Our team reviews every submission, 
+        and selected works are featured each month on our Fan Favorites and Featured Pieces pages.
+      </p>
+
+      <div style="margin-top: 1.5rem;"></div>
+
+      <form id="playerForm" action="#" method="post" onsubmit="this.classList.add('submitted'); return false;">
+        
+        <fieldset>
+          <legend class="fluid-heading">Your Info</legend>
+
+          <label class="fluid-small" for="firstName">First Name <span class="required-star">*</span></label>
+          <input type="text" id="firstName" name="firstName" required minlength="1" maxlength="27" placeholder="Your Name">
+          <span class="error-msg fluid-small">Let us know what to call you!</span>
+
+          <label class="fluid-small" for="lastName">Last Name <span class="required-star">*</span></label>
+          <input type="text" id="lastName" name="lastName" required minlength="1" maxlength="27" placeholder="Your Last Name">
+          <span class="error-msg fluid-small">Your last name helps us keep submissions organized.</span>
+
+          <label class="fluid-small" for="email">Email Address <span class="required-star">*</span></label>
+          <input type="email" id="email" name="email" required
+                 pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                 placeholder="name@example.com">
+          <span class="error-msg fluid-small">We'll only contact you if your piece is featured or if you requested updates.</span>
+
+          <label class="fluid-small" for="phone">Phone Number <span class="required-star">*</span></label>
+          <input type="tel" id="phone" name="phone" required
+                 pattern="^\([0-9]{3}\) [0-9]{3}-[0-9]{4}$" placeholder="(123) 456-7890">
+          <span class="error-msg fluid-small">A phone number helps us reach you quickly if your submission is selected.</span>
+        </fieldset>
+
+        <fieldset>
+          <legend class="fluid-heading">Your Glass Art Interests</legend>
+
+          <label class="fluid-small" for="birthdate">When did you become interested in glass art? </label>
+          <input type="date" id="birthdate" name="birthdate">
+          <span class="error-msg fluid-small">Tell us when your glassblowing fascination began!</span>
+
+          <label class="fluid-small" for="gender">How do you describe your fan identity? (optional)</label>
+          <select id="gender" name="gender">
+            <option value="">Prefer not to say</option>
+            <option value="Artist">Glass Artist</option>
+            <option value="Fan">Dedicated Fan</option>
+          </select>
+
+          <label class="fluid-small" for="medical">Favorite Glass Techniques or Styles</label>
+          <textarea id="medical" name="medical" rows="3" cols="50" minlength="3" maxlength="124" placeholder="e.g., blown glass, lampworking, fused glass, etc."></textarea>
+
+          <label class="fluid-small"><input type="checkbox" id="medical-na" name="medical-na" value="N/A"> I'm new and excited to learn! </label>
+
+          <p class="note fluid-small">If you're not sure yet, just check “I'm new and excited to learn!”</p>
+        </fieldset>
+
+        <fieldset>
+          <legend class="fluid-heading">Community Preferences</legend>
+
+          <label class="fluid-small" for="league">How would you like to interact with the community? <span class="required-star">*</span></label>
+          <select id="league" name="league" required>
+            <option value="">-- Select an Option --</option>
+            <option value="share">I want to share my favorite pieces!</option>
+            <option value="observe">I prefer looking at others' art.</option>
+          </select>
+          <span class="error-msg fluid-small">Please select an option to help us place you in our monthly features or updates.</span>
+
+          <label class="fluid-small" for="experience">What draws you to glassblowing?</label>
+          <textarea id="experience" name="experience" rows="4" cols="50" minlength="3" maxlength="124"
+            placeholder="The colors? The heat? The craftsmanship? Tell us!"></textarea>
+        </fieldset>
+
+        <fieldset>
+          <legend class="fluid-heading">What Do You Love Most About Glass Art?</legend>
+          <p class="fluid-small">Select your favorite aspect <span class="required-star">*</span></p>
+
+          <label class="fluid-small"><input type="radio" name="positions" value="Goalkeeper" required> The molten glass process</label>
+          <label class="fluid-small"><input type="radio" name="positions" value="Defender"> The vibrant colors</label>
+          <label class="fluid-small"><input type="radio" name="positions" value="Midfielder"> The unique shapes</label>
+          <label class="fluid-small"><input type="radio" name="positions" value="Forward"> The finished pieces</label>
+          <span class="error-msg fluid-small">Please choose one -- we love learning about our fans!</span>
+        </fieldset>
+
+        <fieldset>
+          <legend class="fluid-heading">Fan Shirt Size</legend>
+
+          <label class="fluid-small" for="size">Select your fan shirt size <span class="required-star">*</span></label>
+          <select id="size" name="size" required>
+            <option value="">-- Select a Size --</option>
+            <option value="XS">XS</option>
+            <option value="S">S</option>
+            <option value="M">M</option>
+            <option value="L">L</option>
+            <option value="XL">XL</option>
+          </select>
+          <span class="error-msg fluid-small">Choose a size in case we release community merch someday!</span>
+        </fieldset>
+
+        <fieldset>
+          <legend class="fluid-heading">Community Agreement</legend>
+
+          <label class="fluid-small" for="waiver">Upload a Photo of Your Favorite Piece For Submission to be Featured on Our Page!</label>
+          <input type="file" id="waiver" name="waiver" required>
+          
+          <label class="fluid-small"><input type="checkbox" name="agree" required> 
+            I agree to be kind, and respectful, to others pieces featured on this page. <span class="required-star">*</span></label>
+          <span class="error-msg fluid-small">Please agree to our community guideline, let's created a supportive environment!</span>
+        </fieldset>
+
+<div class="form-buttons">
+        <input type="submit" value="Submit Registration">
+</div>
+      </form> 
+
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <nav id="footer-nav" aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html" class="fluid-small">Home</a></li>
+        <li><a href="about.html" class="fluid-small">About</a></li>
+        <li><a href="services.html" class="fluid-small">Fan Favorites</a></li>
+        <li><a href="gallery.html" class="fluid-small">Featured Pieces</a></li>
+        <li><a href="contact.html" class="current fluid-small">Contact</a></li>
+      </ul>
+    </nav>
+
+    <p class="fluid-small">&copy; 2025 Glassblowing Fan Page | Follow us on Instagram &amp; Twitter To Interact And Comment</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glassblowing Fan Page | About</title>
+
+  <!-- normalize -->
+  <link rel="stylesheet" href="normalize.css" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;700&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- header & nav -->
+  <header>
+    <nav class="navbar">
+      <div class="nav-left">
+        <a href="#about-content" class="fluid-small">Jump to Content</a>
+      </div>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="hamburger">☰</label>
+
+      <div class="nav-right">
+        <ul>
+          <li><a href="index.html" class="fluid-small">Home</a></li>
+          <li><a href="about.html" class="current fluid-small">About</a></li>
+          <li><a href="services.html" class="fluid-small">Fan Favorites</a></li>
+          <li><a href="gallery.html" class="fluid-small">Featured Pieces</a></li>
+          <li><a href="contact.html" class="fluid-small">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- main content -->
+  <main id="about-content">
+    
+    <!-- hero / intro -->
+    <section class="intro-section">
+      <div class="intro-content-wrapper">
+        <picture>
+          <source media="(max-width: 600px)" srcset="images/site-logo-600.webp" type="image/webp" />
+          <source media="(max-width: 900px)" srcset="images/site-logo-900.webp" type="image/webp" />
+          <source media="(max-width: 1200px)" srcset="images/site-logo-1200.webp" type="image/webp" />
+          <img class="glass-logo" src="images/site-logo.png" alt="Water & Fire Icon" loading="lazy"/>
+        </picture>
+
+        <div class="intro-text-wrapper">
+          <h1 class="fluid-heading">ABOUT OUR PASSION FOR GLASSBLOWING</h1>
+          <p class="fluid-paragraph">
+            Glassblowing is more than a craft, it's an art form that combines skill, creativity, and the magic of molten glass. 
+            From massive sculptures to delicate vases, every piece tells a story of skill and imagination.
+          </p>
+          <p class="fluid-paragraph">
+            Inspired by artists like Dale Chihuly and local glass studios along the Oregon coast, our goal is to celebrate this timeless craft, share its beauty, and connect enthusiasts worldwide. 
+            Whether you're a dedicated fan or a curious newcomer, you'll find inspiration here.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- div line -->
+    <div class="warm-accent-line"></div>
+
+    <!-- expandable content -->
+    <section class="intro-section">
+      <input type="checkbox" id="expand-about" class="expand-toggle">
+      <label for="expand-about" class="expand-label">
+  <span class="click-here"><strong>CLICK HERE </strong></span> To Learn More About The Process of Glassblowing!
+</label>
+
+
+     <div class="expandable-content">
+  <h1 class="fluid-heading">THE GLASSBLOWING PROCESS</h1>
+
+  <p class="fluid-paragraph">
+
+    As demontsrated in this video, 
+    <a 
+      href="https://www.youtube.com/watch?time_continue=166&v=HkLpAw9u-UU&embeds_referring_euri=https%3A%2F%2Fwww.bing.
+      com%2F&embeds_referring_origin=https%3A%2F%2Fwww.bing.com&source_ve_path=Mjg2NjY&themeRefresh=1" 
+      class="info-link"
+    >
+      Glassblowing
+    </a>
+    is a fascinating blend of art and science that begins with heating
+    silica sand, soda ash, and limestone in a furnace until it melts into glowing molten glass. 
+    It reaches roughly 2,000°F. Using a long hollow metal blowpipe, the glassblower gathers
+    a small amount of molten glass and carefully inflates it by blowing through the pipe, forming a bubble that
+    will eventually take shape as a vase, bowl, or sculpture. 
+    </p>
+    <br>
+    <p>
+    The process requires patience and precision, as too 
+    much or too little air can change the form entirely. The artist then shapes the glass by rolling, swinging, and 
+    using specialized tools such as jacks, paddles, and shears, all while continuously rotating the piece to maintain 
+    even heat and prevent cracks. 
+    </p>
+    <br>
+    <p>
+    Colors are added by rolling the glass in powdered pigments or layering
+    different colored glass, creating vibrant swirls and patterns that evolve as the glass moves and cools.
+    Once the desired shape is achieved, the piece must cool slowly in an annealer to ensure it
+    doesn't crack—a step that highlights the delicate balance between heat, timing, and technique. 
+    It's incredible to see how fluid and moldable this
+    glass becomes what some would describe as almost alive.
+  </p>
+</div>
+    </section>
+
+
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <nav id="footer-nav" aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html" class="fluid-small">Home</a></li>
+        <li><a href="about.html" class="current fluid-small">About</a></li>
+        <li><a href="services.html" class="fluid-small">Fan Favorites</a></li>
+        <li><a href="gallery.html" class="fluid-small">Featured Pieces</a></li>
+        <li><a href="contact.html" class="fluid-small">Contact</a></li>
+      </ul>
+    </nav>
+
+    <p class="fluid-small">&copy; 2025 Glassblowing Fan Page | Follow us on Instagram &amp; Twitter</p>
+  </footer>
+
+</body>
+</html>

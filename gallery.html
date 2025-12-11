@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glassblowing Fan Page | Feautured Pieces</title>
+
+  <!-- normalize -->
+  <link rel="stylesheet" href="normalize.css" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;700&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- main CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="nav-left">
+        <a href="#favorites-grid" class="fluid-small">Jump to Content</a>
+      </div>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="hamburger">☰</label>
+
+      <div class="nav-right">
+        <ul>
+          <li><a href="index.html" class="fluid-small">Home</a></li>
+          <li><a href="about.html" class="fluid-small">About</a></li>
+          <li><a href="services.html" class="fluid-small">Fan Favorites</a></li>
+          <li><a href="gallery.html" class="current fluid-small">Featured Pieces</a></li>
+          <li><a href="contact.html" class="fluid-small">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="intro-section">
+      <div class="intro-content-wrapper">
+        <h1 class="fluid-heading">FEAUTRED PIECES</h1>
+
+        <p class="fluid-paragraph">
+          Check out these featured glass pieces!
+          These were each submitted by one of you through our 
+          contact form and selected by our team to highlight local and 
+          emerging artists.
+        </p>
+
+        <p>
+          Have a piece of your own or a work by another local artist you'd 
+          like featured? Visit our contact page and send it in!
+        </p>
+
+        <div class="warm-accent-line"></div>
+      </div>
+    </section>
+
+    <!-- fan favs -->
+    <section class="favorites-grid-section">
+      <div id="favorites-grid">
+
+        <!-- card 1 -->
+        <article class="gallery-card">
+          <a href="https://alderhouseglass.com/">
+            <picture>
+              <source media="(max-width: 600px)" srcset="images/ball-600.webp" type="image/webp">
+              <source media="(max-width: 900px)" srcset="images/ball-900.webp" type="image/webp">
+              <source media="(max-width: 1200px)" srcset="images/ball-1200.webp" type="image/webp">
+              <img src="images/ball.jpg" alt="Tree Branch With Glass Ornaments">
+            </picture>
+          </a>
+
+          <div class="gallery-card-text">
+            <h2 class="fluid-heading">Alderhouse Glass Blowers</h2>
+            <a href="https://alderhouseglass.com/" class="featured-link">
+              <strong><em><cite>Alderhouse Glass Blowers</cite></em></strong>
+            </a>,
+            is a glassmaking shop on the Oregon Coast where 
+            visitors can watch molten glass be crafted by local artists. 
+            Known for their hand-blown vases and ornaments, they are praised by visitors 
+            as perfect souvenirs.
+          </div>
+        </article>
+
+        <!-- card 2 -->
+        <article class="gallery-card">
+          <a href="https://www.icefireglassworks.com/product-page/ohana">
+            <picture>
+              <source media="(max-width: 600px)" srcset="images/whale-600.webp" type="image/webp">
+              <source media="(max-width: 900px)" srcset="images/whale-900.webp" type="image/webp">
+              <source media="(max-width: 1200px)" srcset="images/whale-1200.webp" type="image/webp">
+              <img src="images/whale.jpg" alt="Family of Whale Sculpture">
+            </picture>
+          </a>
+
+          <div class="gallery-card-text">
+            <h2 class="fluid-heading">Ohana</h2>
+
+            <a href="https://www.icefireglassworks.com/product-page/ohana" class="featured-link">
+              <strong><em><cite>Ohana</cite></em></strong>
+            </a>,
+            is a vibrant blown-glass sculpture by the artists 
+            <a href="https://thompsonstudioglass.myshopify.com/"class="fe-link"><strong>Jeff</strong> & <strong>Heather Thompson
+            </strong></a> at <a href="https://www.icefireglassworks.com/"class="fe-link"><strong>Icefire Glassworks</strong></a>, known 
+            for their vivid and captivating designs. This piece celebrates family, connection, and the natural rhythms of the coast.
+          </div>
+        </article>
+
+        <!-- card 3 -->
+        <article class="gallery-card">
+          <a href="https://laughingsquid.com/oregon-artist-creates-a-stunning-line-of-vibrantly-colored-hand-blown-glass-sea-creatures/">
+            <picture>
+              <source media="(max-width: 600px)" srcset="images/squid-600.jpg.webp" type="image/webp">
+              <source media="(max-width: 900px)" srcset="images/squid-900.jpg.webp" type="image/webp">
+              <source media="(max-width: 1200px)" srcset="images/squid-1200.jpg.webp" type="image/webp">
+              <img src="images/squid.jpg.jpg" alt="Orange-Yellow Squid">
+            </picture>
+          </a>
+
+          <div class="gallery-card-text">
+            <h2 class="fluid-heading">Laughing Squid</h2>
+
+            <a href="https://laughingsquid.com/oregon-artist-creates-a-stunning-line-of-vibrantly-colored-hand-blown-glass-sea-creatures/" class="featured-link">
+              <strong><em><cite>Laughing Squid</cite></em></strong>
+            </a>,
+            a vibrant blown-glass squid sculpture by artist <a href="https://visualflood.com/post/amazing-hand-blown-glass-creatures-by-scott-bisson"class="fe-link"><strong>Scott Bisson</strong>
+            </a>, showcasing his signature 
+            style of dynamic marine life rendered in bright, translucent color. Bisson is known for his vividly colored
+            glass creations of octopi, frogs, lizards, and other creatures. With nearly two decades of glassblowing expertise, 
+            this piece captures that skill.
+          </div>
+        </article>
+
+        <!-- card 4 -->
+        <article class="gallery-card">
+          <a href="https://habatatgalleries.com/artwork/josh-raiffe-ghost-ruby/">
+            <picture>
+              <source media="(max-width: 600px)" srcset="images/purse-600.webp" type="image/webp">
+              <source media="(max-width: 900px)" srcset="images/purse-900.webp" type="image/webp">
+              <source media="(max-width: 1200px)" srcset="images/purse-1200.webp" type="image/webp">
+              <img src="images/purse.jpg" alt="Glass Purse Sculpture">
+            </picture>
+          </a>
+
+          <div class="gallery-card-text">
+            <h2 class="fluid-heading">Ghost Ruby</h2>
+
+            <a href="https://habatatgalleries.com/artwork/josh-raiffe-ghost-ruby/" class="featured-link">
+              <strong><em><cite>Ghost Ruby</cite></em></strong>
+            </a>,
+            (2023) by glass artist <a href="https://www.raiffe.com/" class="fe-link"><strong>Josh Raiffe</strong> </a>is a 7″ x 3″ x 8″ blown
+            and cold-worked purse sculpture. Raiffe is known for his signature purse glass forms, which are not only decorative scultures but are 
+            functional pieces, sproted by cleberties such as Doja Cat and Kylie Jenner.
+            This Purse blends playful design with precise craftsmanship and captures his style perfectly with 
+            its gem-like clarity.
+          </div>
+        </article>
+
+      </div> <!-- closes #favorites-grid -->
+    </section> <!-- closes favorites-grid-section -->
+  </main> <!-- closes main -->
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <nav id="footer-nav" aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html" class="fluid-small">Home</a></li>
+        <li><a href="about.html" class="fluid-small">About</a></li>
+        <li><a href="services.html" class="fluid-small">Fan Favorites</a></li>
+        <li><a href="gallery.html" class="fluid-small">Featured Pieces</a></li>
+        <li><a href="contact.html" class="fluid-small">Contact</a></li>
+      </ul>
+    </nav>
+
+    <p class="fluid-small">&copy; 2025 Glassblowing Fan Page | Follow us on Instagram &amp; Twitter To Interact And Comment</p>
+  </footer>
+
+</body>
+</html>

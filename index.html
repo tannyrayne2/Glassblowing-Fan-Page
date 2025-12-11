@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glassblowing Fan page | Home</title>
+
+  <!-- normalizer -->
+  <link rel="stylesheet" href="normalize.css" />
+
+  <!-- google fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;700&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- css -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- header & nav -->
+  <header>
+    <nav class="navbar">
+      <div class="nav-left">
+        <a href="#discover-craft" class="fluid-small">Jump to Content</a>
+      </div>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="hamburger">☰</label>
+
+      <div class="nav-right">
+        <ul>
+          <li><a href="index.html" class="current fluid-small">Home</a></li>
+          <li><a href="about.html" class="fluid-small">About</a></li>
+          <li><a href="services.html" class="fluid-small">Fan Favorites</a></li>
+          <li><a href="gallery.html" class="fluid-small">Featured Pieces</a></li>
+          <li><a href="contact.html" class="fluid-small">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- hero -->
+  <main id="main-content">
+    <section class="top-section" id="discover-craft">
+      <article class="card">
+        <div class="card-content">
+          <h2 class="fluid-heading">DISCOVER THE BEAUTY</h2>
+          <p class="card-text fluid-paragraph small-hero-text">
+            Explore the mesmerizing artistry of molten glass and its transformation into stunning creations, inspired by Chihuly Garden.
+          </p>
+          <a class="card-button fluid-small" href="gallery.html">View Featured Pieces</a>
+        </div>
+      </article>
+    </section>
+
+    
+   <!-- centered intro section with icon -->
+<section class="intro-section">
+  <div class="intro-content-wrapper">
+    <!-- responsive icon -->
+    <picture>
+      <source media="(max-width: 600px)" srcset="images/glass-logo-600.webp" type="image/webp" />
+      <source media="(max-width: 900px)" srcset="images/glass-logo-900.webp" type="image/webp" />
+      <source media="(max-width: 1200px)" srcset="images/glass-logo-1200.webp" type="image/webp" />
+      <img
+        class="glass-logo"
+        src="images/glass-logo.png"
+        alt="Glassblowing Icon"
+        loading="lazy"
+      />
+    </picture>
+
+    <!-- text wrapper for flex layout -->
+    <div class="intro-text-wrapper">
+      <h1 class="fluid-heading">Welcome To The Glassblowing Fan Page!</h1>
+      <h3 class="fluid-small">~Why we love it~</h3>
+
+      <div class="intro-card">
+        <p class="fluid-paragraph">
+          Glassblowing is a craft that captures the imagination with its colors, shapes, and the sheer magic of molten glass. 
+          Inspired by the exquisite works at <a href="https://www.oregoncoastglassworks.com/" class="fluid-paragraph">
+            <cite>Oregon Coast Glassworks</cite> </a> and the <a href="https://www.chihuly.com/exhibitions/chihuly-garden-and-glass/chihuly-garden-and-glass" 
+            class="fluid-paragraph">Chihuly Garden</a>, this site is dedicated to celebrating the artistry and skill of glassblowers everywhere. Learn more about 
+            our fascination <a href="about.html" class="fluid-paragraph">here</a>.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- div line -->
+<div class="warm-accent-line"></div>
+
+    <!-- expandable section -->
+    <div class="intro-section">
+      <input type="checkbox" id="expand1" class="expand-toggle">
+      <label for="expand1" class="expand-label">
+  <span class="click-here"><strong>CLICK  HERE </strong></span>To Learn More About the Purpose of This Site
+</label>
+ 
+      <div class="expandable-content">
+        <p class="fluid-paragraph">
+          From delicate vases to swirling sculptures, every piece tells a story.  
+          This fan site is a place to share images, admire techniques, and explore 
+          the creativity of glassblowing enthusiasts worldwide. For beginners, 
+         watching molten glass transform into a solid object is mere magic. This craft, while requiring much patience, 
+         is among the most mesmerizing out there.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- fixed box -->
+  <div id="fixed-box">
+    <a href="services.html" class="fixed-link">Check out our favorite pieces!</a>
+    </div>
+  
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <nav id="footer-nav" aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html" class="current fluid-small">Home</a></li>
+        <li><a href="about.html" class="fluid-small">About</a></li>
+        <li><a href="services.html" class="fluid-small">Fan Favorites</a></li>
+        <li><a href="gallery.html" class="fluid-small">Featured Pieces</a></li>
+        <li><a href="contact.html" class="fluid-small">Contact</a></li>
+      </ul>
+    </nav>
+
+    <p class="fluid-small">&copy; 2025 Glassblowing Fan Page | Follow us on Instagram &amp; Twitter</p>
+  </footer>
+</body>
+</html>
